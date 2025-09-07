@@ -1,0 +1,75 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - PlayerSpawn
+  - FadeSystem
+  - InteractUI
+  - SwordRayon
+  - Z1
+  - Z2
+  - Plateforme
+  - Wagon
+  - JumpBox
+  - TransformBox
+  - Boss
+  - Boss_Punch
+  - BossPunch2
+  - FlyZone
+  - Rocket
+  - MoonGravity
+  - ResetBox
+  - Balai_Tab
+  - Fire_Tab
+  - NormalState
+  - Eclair
+  - DeathCircle
+  - Flamme
+  - JumpBox1
+  - JumpBox2
+  - GroundForBoss
+  - GroundForBoss1
+  - BossGround1
+  - FinalBoss
+  - BossJump
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - Player
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  m_RenderingLayers:
+  - Default

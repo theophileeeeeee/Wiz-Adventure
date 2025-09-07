@@ -1,0 +1,333 @@
+fileFormatVersion: 2
+guid: 0c99f85754c9ac5449734028abc8407f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1151356578589048053
+    second: demon_slime_FREE_v1.0_288x160_spritesheet - Copie (3) - Copie_0
+  - first:
+      213: -6489889499053760120
+    second: demon_slime_FREE_v1.0_288x160_spritesheet - Copie (3) - Copie_1
+  - first:
+      213: -2864371367945470873
+    second: demon_slime_FREE_v1.0_288x160_spritesheet - Copie (3) - Copie_2
+  - first:
+      213: -7463993759915721710
+    second: demon_slime_FREE_v1.0_288x160_spritesheet - Copie (3) - Copie_3
+  - first:
+      213: 3134031344481335954
+    second: demon_slime_FREE_v1.0_288x160_spritesheet - Copie (3) - Copie_4
+  - first:
+      213: 4123204051364362521
+    second: demon_slime_FREE_v1.0_288x160_spritesheet - Copie (3) - Copie_5
+  - first:
+      213: 8203001030186871006
+    second: demon_slime_FREE_v1.0_288x160_spritesheet - Copie (3) - Copie_6
+  - first:
+      213: 2250078215445080162
+    second: demon_slime_FREE_v1.0_288x160_spritesheet - Copie (3) - Copie_7
+  - first:
+      213: 1939783422705142520
+    second: demon_slime_FREE_v1.0_288x160_spritesheet - Copie (3) - Copie_8
+  - first:
+      213: -6530571678494626944
+    second: demon_slime_FREE_v1.0_288x160_spritesheet - Copie (3) - Copie_9
+  - first:
+      213: -371626953718735127
+    second: demon_slime_FREE_v1.0_288x160_spritesheet - Copie (3) - Copie_10
+  - first:
+      213: 4064699075501804382
+    second: demon_slime_FREE_v1.0_288x160_spritesheet - Copie (3) - Copie_11
+  - first:
+      213: -4505655920179527341
+    second: demon_slime_FREE_v1.0_288x160_spritesheet - Copie (3) - Copie_12
+  - first:
+      213: 44777818358337169
+    second: demon_slime_FREE_v1.0_288x160_spritesheet - Copie (3) - Copie_13
+  - first:
+      213: 9183589219107641668
+    second: demon_slime_FREE_v1.0_288x160_spritesheet - Copie (3) - Copie_14
+  - first:
+      213: -871952460275262646
+    second: demon_slime_FREE_v1.0_288x160_spritesheet - Copie (3) - Copie_15
+  - first:
+      213: -8779678586770380619
+    second: demon_slime_FREE_v1.0_288x160_spritesheet - Copie (3) - Copie_16
+  - first:
+      213: -5333654664180755650
+    second: demon_slime_FREE_v1.0_288x160_spritesheet - Copie (3) - Copie_17
+  - first:
+      213: -6407525799270960029
+    second: demon_slime_FREE_v1.0_288x160_spritesheet - Copie (3) - Copie_18
+  - first:
+      213: -5273975093985696967
+    second: demon_slime_FREE_v1.0_288x160_spritesheet - Copie (3) - Copie_19
+  - first:
+      213: 5945049253164917855
+    second: demon_slime_FREE_v1.0_288x160_spritesheet - Copie (3) - Copie_20
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: demon_slime_FREE_v1.0_288x160_spritesheet - Copie (3) - Copie_11
+      rect:
+        serializedVersion: 2
+        x: 1277
+        y: 51
+        width: 98
+        height: 107
+      alignment: 9
+      pivot: {x: 0.4961249, y: 0.5383084}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5bc4220646b86830800000000000000
+      internalID: 4064699075501804382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_slime_FREE_v1.0_288x160_spritesheet - Copie (3) - Copie_14
+      rect:
+        serializedVersion: 2
+        x: 1581
+        y: 48
+        width: 92
+        height: 113
+      alignment: 9
+      pivot: {x: 0.37094516, y: 0.5695548}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4499400fcb9a27f70800000000000000
+      internalID: 9183589219107641668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_slime_FREE_v1.0_288x160_spritesheet - Copie (3) - Copie_16
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 51
+        width: 156
+        height: 113
+      alignment: 9
+      pivot: {x: 0.5416177, y: 0.47335282}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b8a27197d0582680800000000000000
+      internalID: -8779678586770380619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_slime_FREE_v1.0_288x160_spritesheet - Copie (3) - Copie_18
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 51
+        width: 158
+        height: 105
+      alignment: 9
+      pivot: {x: 0.54948485, y: 0.4984973}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 364bd4deb35e317a0800000000000000
+      internalID: -6407525799270960029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_slime_FREE_v1.0_288x160_spritesheet - Copie (3) - Copie_19
+      rect:
+        serializedVersion: 2
+        x: 638
+        y: 51
+        width: 162
+        height: 106
+      alignment: 9
+      pivot: {x: 0.5468708, y: 0.45200515}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 933a9b048931fc6b0800000000000000
+      internalID: -5273975093985696967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: demon_slime_FREE_v1.0_288x160_spritesheet - Copie (3) - Copie_20
+      rect:
+        serializedVersion: 2
+        x: 982
+        y: 51
+        width: 104
+        height: 108
+      alignment: 9
+      pivot: {x: 0.31371015, y: 0.47789136}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f54a81b2cce018250800000000000000
+      internalID: 5945049253164917855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 94b2029f54d1f50489b1fed47ea19f4b
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      demon_slime_FREE_v1.0_288x160_spritesheet - Copie (3) - Copie_0: -1151356578589048053
+      demon_slime_FREE_v1.0_288x160_spritesheet - Copie (3) - Copie_1: -6489889499053760120
+      demon_slime_FREE_v1.0_288x160_spritesheet - Copie (3) - Copie_10: -371626953718735127
+      demon_slime_FREE_v1.0_288x160_spritesheet - Copie (3) - Copie_11: 4064699075501804382
+      demon_slime_FREE_v1.0_288x160_spritesheet - Copie (3) - Copie_12: -4505655920179527341
+      demon_slime_FREE_v1.0_288x160_spritesheet - Copie (3) - Copie_13: 44777818358337169
+      demon_slime_FREE_v1.0_288x160_spritesheet - Copie (3) - Copie_14: 9183589219107641668
+      demon_slime_FREE_v1.0_288x160_spritesheet - Copie (3) - Copie_15: -871952460275262646
+      demon_slime_FREE_v1.0_288x160_spritesheet - Copie (3) - Copie_16: -8779678586770380619
+      demon_slime_FREE_v1.0_288x160_spritesheet - Copie (3) - Copie_17: -5333654664180755650
+      demon_slime_FREE_v1.0_288x160_spritesheet - Copie (3) - Copie_18: -6407525799270960029
+      demon_slime_FREE_v1.0_288x160_spritesheet - Copie (3) - Copie_19: -5273975093985696967
+      demon_slime_FREE_v1.0_288x160_spritesheet - Copie (3) - Copie_2: -2864371367945470873
+      demon_slime_FREE_v1.0_288x160_spritesheet - Copie (3) - Copie_20: 5945049253164917855
+      demon_slime_FREE_v1.0_288x160_spritesheet - Copie (3) - Copie_3: -7463993759915721710
+      demon_slime_FREE_v1.0_288x160_spritesheet - Copie (3) - Copie_4: 3134031344481335954
+      demon_slime_FREE_v1.0_288x160_spritesheet - Copie (3) - Copie_5: 4123204051364362521
+      demon_slime_FREE_v1.0_288x160_spritesheet - Copie (3) - Copie_6: 8203001030186871006
+      demon_slime_FREE_v1.0_288x160_spritesheet - Copie (3) - Copie_7: 2250078215445080162
+      demon_slime_FREE_v1.0_288x160_spritesheet - Copie (3) - Copie_8: 1939783422705142520
+      demon_slime_FREE_v1.0_288x160_spritesheet - Copie (3) - Copie_9: -6530571678494626944
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

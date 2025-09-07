@@ -1,0 +1,702 @@
+fileFormatVersion: 2
+guid: a9f868fa998a6394b9c81b34a49778aa
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7553838138057652476
+    second: "Capture d\u2019\xE9cran (64)-Photoroom_0"
+  - first:
+      213: 54886319452736989
+    second: "Capture d\u2019\xE9cran (64)-Photoroom_1"
+  - first:
+      213: 1193816448631118339
+    second: "Capture d\u2019\xE9cran (64)-Photoroom_2"
+  - first:
+      213: -976554759932726166
+    second: "Capture d\u2019\xE9cran (64)-Photoroom_3"
+  - first:
+      213: -9114098378891065044
+    second: "Capture d\u2019\xE9cran (64)-Photoroom_4"
+  - first:
+      213: 972417339625309187
+    second: "Capture d\u2019\xE9cran (64)-Photoroom_5"
+  - first:
+      213: -4494454683503238401
+    second: "Capture d\u2019\xE9cran (64)-Photoroom_6"
+  - first:
+      213: 2787203419079858103
+    second: "Capture d\u2019\xE9cran (64)-Photoroom_7"
+  - first:
+      213: 3029133861181023839
+    second: "Capture d\u2019\xE9cran (64)-Photoroom_8"
+  - first:
+      213: 4584523483797601025
+    second: "Capture d\u2019\xE9cran (64)-Photoroom_9"
+  - first:
+      213: 1550285027169499042
+    second: "Capture d\u2019\xE9cran (64)-Photoroom_10"
+  - first:
+      213: 1764618050988032897
+    second: "Capture d\u2019\xE9cran (64)-Photoroom_11"
+  - first:
+      213: -5555376763747956068
+    second: "Capture d\u2019\xE9cran (64)-Photoroom_12"
+  - first:
+      213: -4516387195050841016
+    second: "Capture d\u2019\xE9cran (64)-Photoroom_13"
+  - first:
+      213: 7955236597417896011
+    second: "Capture d\u2019\xE9cran (64)-Photoroom_14"
+  - first:
+      213: -5019272577958494224
+    second: "Capture d\u2019\xE9cran (64)-Photoroom_15"
+  - first:
+      213: -4798470867278371040
+    second: "Capture d\u2019\xE9cran (64)-Photoroom_16"
+  - first:
+      213: 1906282894587678820
+    second: "Capture d\u2019\xE9cran (64)-Photoroom_17"
+  - first:
+      213: 4860560213168797691
+    second: "Capture d\u2019\xE9cran (64)-Photoroom_18"
+  - first:
+      213: 4621003133086515396
+    second: "Capture d\u2019\xE9cran (64)-Photoroom_19"
+  - first:
+      213: 3752963802929195428
+    second: "Capture d\u2019\xE9cran (64)-Photoroom_20"
+  - first:
+      213: 4751478214266470105
+    second: "Capture d\u2019\xE9cran (64)-Photoroom_21"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "Capture d\u2019\xE9cran (64)-Photoroom_0"
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 716
+        width: 140
+        height: 129
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40786424c306b2790800000000000000
+      internalID: -7553838138057652476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Capture d\u2019\xE9cran (64)-Photoroom_1"
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 716
+        width: 140
+        height: 133
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddd420611def2c000800000000000000
+      internalID: 54886319452736989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Capture d\u2019\xE9cran (64)-Photoroom_2"
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 716
+        width: 140
+        height: 129
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30a1da32cb9419010800000000000000
+      internalID: 1193816448631118339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Capture d\u2019\xE9cran (64)-Photoroom_3"
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 716
+        width: 140
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a643e7eae949272f0800000000000000
+      internalID: -976554759932726166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Capture d\u2019\xE9cran (64)-Photoroom_4"
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 542
+        width: 140
+        height: 130
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c290c3e10d7348180800000000000000
+      internalID: -9114098378891065044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Capture d\u2019\xE9cran (64)-Photoroom_5"
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 542
+        width: 140
+        height: 130
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3040cc51b68be7d00800000000000000
+      internalID: 972417339625309187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Capture d\u2019\xE9cran (64)-Photoroom_6"
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 542
+        width: 140
+        height: 133
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff2e2ba274d70a1c0800000000000000
+      internalID: -4494454683503238401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Capture d\u2019\xE9cran (64)-Photoroom_7"
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 542
+        width: 140
+        height: 130
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b7520f0eb22ea620800000000000000
+      internalID: 2787203419079858103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Capture d\u2019\xE9cran (64)-Photoroom_8"
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 542
+        width: 141
+        height: 130
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f566dcc9235a90a20800000000000000
+      internalID: 3029133861181023839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Capture d\u2019\xE9cran (64)-Photoroom_9"
+      rect:
+        serializedVersion: 2
+        x: 847
+        y: 542
+        width: 140
+        height: 133
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10b313491df7f9f30800000000000000
+      internalID: 4584523483797601025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Capture d\u2019\xE9cran (64)-Photoroom_10"
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 368
+        width: 148
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a77b09b408b38510800000000000000
+      internalID: 1550285027169499042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Capture d\u2019\xE9cran (64)-Photoroom_11"
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 368
+        width: 147
+        height: 139
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 183426d94ce2d7810800000000000000
+      internalID: 1764618050988032897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Capture d\u2019\xE9cran (64)-Photoroom_12"
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 368
+        width: 136
+        height: 155
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9a085b544657e2b0800000000000000
+      internalID: -5555376763747956068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Capture d\u2019\xE9cran (64)-Photoroom_13"
+      rect:
+        serializedVersion: 2
+        x: 507
+        y: 368
+        width: 152
+        height: 113
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84c2fd266c19251c0800000000000000
+      internalID: -4516387195050841016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Capture d\u2019\xE9cran (64)-Photoroom_14"
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 193
+        width: 140
+        height: 130
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b48e745698da66e60800000000000000
+      internalID: 7955236597417896011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Capture d\u2019\xE9cran (64)-Photoroom_15"
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 193
+        width: 140
+        height: 137
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ffbceffe26f75ab0800000000000000
+      internalID: -5019272577958494224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Capture d\u2019\xE9cran (64)-Photoroom_16"
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 193
+        width: 140
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 027efca6b28686db0800000000000000
+      internalID: -4798470867278371040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Capture d\u2019\xE9cran (64)-Photoroom_17"
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 193
+        width: 140
+        height: 130
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4605d45513a747a10800000000000000
+      internalID: 1906282894587678820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Capture d\u2019\xE9cran (64)-Photoroom_18"
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 28
+        width: 140
+        height: 111
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf7b253f2cd247340800000000000000
+      internalID: 4860560213168797691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Capture d\u2019\xE9cran (64)-Photoroom_19"
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 28
+        width: 140
+        height: 96
+      alignment: 9
+      pivot: {x: 0.492516, y: 0.56548685}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c0c69dcdd9112040800000000000000
+      internalID: 4621003133086515396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Capture d\u2019\xE9cran (64)-Photoroom_20"
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 28
+        width: 140
+        height: 81
+      alignment: 9
+      pivot: {x: 0.49251643, y: 0.65522844}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a96e78d1b4351430800000000000000
+      internalID: 3752963802929195428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Capture d\u2019\xE9cran (64)-Photoroom_21"
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 28
+        width: 140
+        height: 66
+      alignment: 9
+      pivot: {x: 0.48503157, y: 0.7857606}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9de3c5fe244a0f140800000000000000
+      internalID: 4751478214266470105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: fde41fe17742a284b8918a612f870e87
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "Capture d\u2019\xE9cran (64)-Photoroom_0": -7553838138057652476
+      "Capture d\u2019\xE9cran (64)-Photoroom_1": 54886319452736989
+      "Capture d\u2019\xE9cran (64)-Photoroom_10": 1550285027169499042
+      "Capture d\u2019\xE9cran (64)-Photoroom_11": 1764618050988032897
+      "Capture d\u2019\xE9cran (64)-Photoroom_12": -5555376763747956068
+      "Capture d\u2019\xE9cran (64)-Photoroom_13": -4516387195050841016
+      "Capture d\u2019\xE9cran (64)-Photoroom_14": 7955236597417896011
+      "Capture d\u2019\xE9cran (64)-Photoroom_15": -5019272577958494224
+      "Capture d\u2019\xE9cran (64)-Photoroom_16": -4798470867278371040
+      "Capture d\u2019\xE9cran (64)-Photoroom_17": 1906282894587678820
+      "Capture d\u2019\xE9cran (64)-Photoroom_18": 4860560213168797691
+      "Capture d\u2019\xE9cran (64)-Photoroom_19": 4621003133086515396
+      "Capture d\u2019\xE9cran (64)-Photoroom_2": 1193816448631118339
+      "Capture d\u2019\xE9cran (64)-Photoroom_20": 3752963802929195428
+      "Capture d\u2019\xE9cran (64)-Photoroom_21": 4751478214266470105
+      "Capture d\u2019\xE9cran (64)-Photoroom_3": -976554759932726166
+      "Capture d\u2019\xE9cran (64)-Photoroom_4": -9114098378891065044
+      "Capture d\u2019\xE9cran (64)-Photoroom_5": 972417339625309187
+      "Capture d\u2019\xE9cran (64)-Photoroom_6": -4494454683503238401
+      "Capture d\u2019\xE9cran (64)-Photoroom_7": 2787203419079858103
+      "Capture d\u2019\xE9cran (64)-Photoroom_8": 3029133861181023839
+      "Capture d\u2019\xE9cran (64)-Photoroom_9": 4584523483797601025
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

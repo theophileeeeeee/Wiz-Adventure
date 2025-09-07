@@ -1,0 +1,2235 @@
+fileFormatVersion: 2
+guid: f34ed67d67531bf499ddfc9fd6b4be57
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -240035880151429609
+    second: ezgif-45d8d6c6e5a579-Photoroom_0
+  - first:
+      213: -5897949713501388113
+    second: ezgif-45d8d6c6e5a579-Photoroom_1
+  - first:
+      213: -435778962528513909
+    second: ezgif-45d8d6c6e5a579-Photoroom_2
+  - first:
+      213: -4662142531803153086
+    second: ezgif-45d8d6c6e5a579-Photoroom_3
+  - first:
+      213: 3520409448165308232
+    second: ezgif-45d8d6c6e5a579-Photoroom_4
+  - first:
+      213: 4020180419253026356
+    second: ezgif-45d8d6c6e5a579-Photoroom_5
+  - first:
+      213: 7565149659551772468
+    second: ezgif-45d8d6c6e5a579-Photoroom_6
+  - first:
+      213: -6480096659131303606
+    second: ezgif-45d8d6c6e5a579-Photoroom_7
+  - first:
+      213: 6554154339117988283
+    second: ezgif-45d8d6c6e5a579-Photoroom_8
+  - first:
+      213: -7906281857043860751
+    second: ezgif-45d8d6c6e5a579-Photoroom_9
+  - first:
+      213: -7534617157694704978
+    second: ezgif-45d8d6c6e5a579-Photoroom_10
+  - first:
+      213: -4655111916822902036
+    second: ezgif-45d8d6c6e5a579-Photoroom_11
+  - first:
+      213: 3006484441014241151
+    second: ezgif-45d8d6c6e5a579-Photoroom_12
+  - first:
+      213: 3490127736270825640
+    second: ezgif-45d8d6c6e5a579-Photoroom_13
+  - first:
+      213: -2472226262982870526
+    second: ezgif-45d8d6c6e5a579-Photoroom_14
+  - first:
+      213: -1780799019672272208
+    second: ezgif-45d8d6c6e5a579-Photoroom_15
+  - first:
+      213: 263871450854420658
+    second: ezgif-45d8d6c6e5a579-Photoroom_16
+  - first:
+      213: 5477647467096426796
+    second: ezgif-45d8d6c6e5a579-Photoroom_17
+  - first:
+      213: -4547680874558353932
+    second: ezgif-45d8d6c6e5a579-Photoroom_18
+  - first:
+      213: 5059304354620323705
+    second: ezgif-45d8d6c6e5a579-Photoroom_19
+  - first:
+      213: -6312978169010114564
+    second: ezgif-45d8d6c6e5a579-Photoroom_20
+  - first:
+      213: 2102252763396629803
+    second: ezgif-45d8d6c6e5a579-Photoroom_21
+  - first:
+      213: -7864226076648201944
+    second: ezgif-45d8d6c6e5a579-Photoroom_22
+  - first:
+      213: -6770426379500942994
+    second: ezgif-45d8d6c6e5a579-Photoroom_23
+  - first:
+      213: -41330884728878215
+    second: ezgif-45d8d6c6e5a579-Photoroom_24
+  - first:
+      213: 7087161147333675419
+    second: ezgif-45d8d6c6e5a579-Photoroom_25
+  - first:
+      213: -2074689144948522312
+    second: ezgif-45d8d6c6e5a579-Photoroom_26
+  - first:
+      213: -1384840577088650688
+    second: ezgif-45d8d6c6e5a579-Photoroom_27
+  - first:
+      213: -485096938386225417
+    second: ezgif-45d8d6c6e5a579-Photoroom_28
+  - first:
+      213: -5090406481131264913
+    second: ezgif-45d8d6c6e5a579-Photoroom_29
+  - first:
+      213: -1674136357623859512
+    second: ezgif-45d8d6c6e5a579-Photoroom_30
+  - first:
+      213: -3484204137598764464
+    second: ezgif-45d8d6c6e5a579-Photoroom_31
+  - first:
+      213: 4288026070448750612
+    second: ezgif-45d8d6c6e5a579-Photoroom_32
+  - first:
+      213: 5066853413592688636
+    second: ezgif-45d8d6c6e5a579-Photoroom_33
+  - first:
+      213: -3140874410903734498
+    second: ezgif-45d8d6c6e5a579-Photoroom_34
+  - first:
+      213: -4506519948840980524
+    second: ezgif-45d8d6c6e5a579-Photoroom_35
+  - first:
+      213: -8701664126062034071
+    second: ezgif-45d8d6c6e5a579-Photoroom_36
+  - first:
+      213: -4044975596000816236
+    second: ezgif-45d8d6c6e5a579-Photoroom_37
+  - first:
+      213: 5859543632610932545
+    second: ezgif-45d8d6c6e5a579-Photoroom_38
+  - first:
+      213: -6465358993425221892
+    second: ezgif-45d8d6c6e5a579-Photoroom_39
+  - first:
+      213: 5806752668994551122
+    second: ezgif-45d8d6c6e5a579-Photoroom_40
+  - first:
+      213: -5211042245071506057
+    second: ezgif-45d8d6c6e5a579-Photoroom_41
+  - first:
+      213: -916302565194994122
+    second: ezgif-45d8d6c6e5a579-Photoroom_42
+  - first:
+      213: 4229679566584099111
+    second: ezgif-45d8d6c6e5a579-Photoroom_43
+  - first:
+      213: 2280974757625769916
+    second: ezgif-45d8d6c6e5a579-Photoroom_44
+  - first:
+      213: 6659452967480034181
+    second: ezgif-45d8d6c6e5a579-Photoroom_45
+  - first:
+      213: -2381519640101574459
+    second: ezgif-45d8d6c6e5a579-Photoroom_46
+  - first:
+      213: 7171884510009315840
+    second: ezgif-45d8d6c6e5a579-Photoroom_47
+  - first:
+      213: -6579263875910710287
+    second: ezgif-45d8d6c6e5a579-Photoroom_48
+  - first:
+      213: -1055974694769547838
+    second: ezgif-45d8d6c6e5a579-Photoroom_49
+  - first:
+      213: -2420509409859892803
+    second: ezgif-45d8d6c6e5a579-Photoroom_50
+  - first:
+      213: -750831105412640905
+    second: ezgif-45d8d6c6e5a579-Photoroom_51
+  - first:
+      213: 5259036108692921281
+    second: ezgif-45d8d6c6e5a579-Photoroom_52
+  - first:
+      213: 9172170624149886372
+    second: ezgif-45d8d6c6e5a579-Photoroom_53
+  - first:
+      213: -4412951736624499831
+    second: ezgif-45d8d6c6e5a579-Photoroom_54
+  - first:
+      213: -5855528926651728914
+    second: ezgif-45d8d6c6e5a579-Photoroom_55
+  - first:
+      213: -2905793556116310019
+    second: ezgif-45d8d6c6e5a579-Photoroom_56
+  - first:
+      213: -8474860577223541851
+    second: ezgif-45d8d6c6e5a579-Photoroom_57
+  - first:
+      213: 5608112810388372257
+    second: ezgif-45d8d6c6e5a579-Photoroom_58
+  - first:
+      213: 832092790996148962
+    second: ezgif-45d8d6c6e5a579-Photoroom_59
+  - first:
+      213: -7937263453604529387
+    second: ezgif-45d8d6c6e5a579-Photoroom_60
+  - first:
+      213: -5809626185320483979
+    second: ezgif-45d8d6c6e5a579-Photoroom_61
+  - first:
+      213: -887368730044013393
+    second: ezgif-45d8d6c6e5a579-Photoroom_62
+  - first:
+      213: -3116938495978738921
+    second: ezgif-45d8d6c6e5a579-Photoroom_63
+  - first:
+      213: 7961250826559550541
+    second: ezgif-45d8d6c6e5a579-Photoroom_64
+  - first:
+      213: 630742438363201816
+    second: ezgif-45d8d6c6e5a579-Photoroom_65
+  - first:
+      213: -7077012656401847837
+    second: ezgif-45d8d6c6e5a579-Photoroom_66
+  - first:
+      213: -8325311293577779111
+    second: ezgif-45d8d6c6e5a579-Photoroom_67
+  - first:
+      213: 2852174427906440790
+    second: ezgif-45d8d6c6e5a579-Photoroom_68
+  - first:
+      213: -6277898340163046518
+    second: ezgif-45d8d6c6e5a579-Photoroom_69
+  - first:
+      213: 2563154406361501996
+    second: ezgif-45d8d6c6e5a579-Photoroom_70
+  - first:
+      213: 1679039097036213746
+    second: ezgif-45d8d6c6e5a579-Photoroom_71
+  - first:
+      213: 5633328151384267004
+    second: ezgif-45d8d6c6e5a579-Photoroom_72
+  - first:
+      213: -3043964062194630873
+    second: ezgif-45d8d6c6e5a579-Photoroom_73
+  - first:
+      213: -7706279744214255363
+    second: ezgif-45d8d6c6e5a579-Photoroom_74
+  - first:
+      213: 5651120892950994543
+    second: ezgif-45d8d6c6e5a579-Photoroom_75
+  - first:
+      213: 2036105333959539141
+    second: ezgif-45d8d6c6e5a579-Photoroom_76
+  - first:
+      213: 5330967826830813928
+    second: ezgif-45d8d6c6e5a579-Photoroom_77
+  - first:
+      213: -1385134795985099593
+    second: ezgif-45d8d6c6e5a579-Photoroom_78
+  - first:
+      213: 5806183007529701798
+    second: ezgif-45d8d6c6e5a579-Photoroom_79
+  - first:
+      213: -3509378858508030867
+    second: ezgif-45d8d6c6e5a579-Photoroom_80
+  - first:
+      213: 1002339037301664114
+    second: ezgif-45d8d6c6e5a579-Photoroom_81
+  - first:
+      213: 489670913045351643
+    second: ezgif-45d8d6c6e5a579-Photoroom_82
+  - first:
+      213: 6924343987957742481
+    second: ezgif-45d8d6c6e5a579-Photoroom_83
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ezgif-45d8d6c6e5a579-Photoroom_0
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 425
+        width: 77
+        height: 97
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71ec93683a83bacf0800000000000000
+      internalID: -240035880151429609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezgif-45d8d6c6e5a579-Photoroom_1
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 425
+        width: 76
+        height: 87
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa202a7fbf5462ea0800000000000000
+      internalID: -5897949713501388113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezgif-45d8d6c6e5a579-Photoroom_2
+      rect:
+        serializedVersion: 2
+        x: 604
+        y: 425
+        width: 77
+        height: 83
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8056e9a75dc3f9f0800000000000000
+      internalID: -435778962528513909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezgif-45d8d6c6e5a579-Photoroom_4
+      rect:
+        serializedVersion: 2
+        x: 860
+        y: 425
+        width: 76
+        height: 82
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84772ddbdb10bd030800000000000000
+      internalID: 3520409448165308232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezgif-45d8d6c6e5a579-Photoroom_6
+      rect:
+        serializedVersion: 2
+        x: 1116
+        y: 425
+        width: 76
+        height: 84
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43f2042988fccf860800000000000000
+      internalID: 7565149659551772468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezgif-45d8d6c6e5a579-Photoroom_7
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 295
+        width: 77
+        height: 96
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a49784aeb621216a0800000000000000
+      internalID: -6480096659131303606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezgif-45d8d6c6e5a579-Photoroom_9
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 306
+        width: 76
+        height: 94
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f2f8c05a8e374290800000000000000
+      internalID: -7906281857043860751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezgif-45d8d6c6e5a579-Photoroom_10
+      rect:
+        serializedVersion: 2
+        x: 604
+        y: 323
+        width: 76
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea23b0d7d99af6790800000000000000
+      internalID: -7534617157694704978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezgif-45d8d6c6e5a579-Photoroom_11
+      rect:
+        serializedVersion: 2
+        x: 860
+        y: 333
+        width: 76
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cea45102068b56fb0800000000000000
+      internalID: -4655111916822902036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezgif-45d8d6c6e5a579-Photoroom_12
+      rect:
+        serializedVersion: 2
+        x: 1116
+        y: 333
+        width: 76
+        height: 77
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7784698bad29b920800000000000000
+      internalID: 3006484441014241151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezgif-45d8d6c6e5a579-Photoroom_13
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 141
+        width: 77
+        height: 90
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a829254fac6f6030800000000000000
+      internalID: 3490127736270825640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezgif-45d8d6c6e5a579-Photoroom_14
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 140
+        width: 146
+        height: 82
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20ab38eef43e0bdd0800000000000000
+      internalID: -2472226262982870526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezgif-45d8d6c6e5a579-Photoroom_15
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 140
+        width: 172
+        height: 85
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b202180ab45947e0800000000000000
+      internalID: -1780799019672272208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezgif-45d8d6c6e5a579-Photoroom_16
+      rect:
+        serializedVersion: 2
+        x: 860
+        y: 140
+        width: 76
+        height: 85
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b07b8ebfa579a300800000000000000
+      internalID: 263871450854420658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezgif-45d8d6c6e5a579-Photoroom_17
+      rect:
+        serializedVersion: 2
+        x: 1116
+        y: 140
+        width: 76
+        height: 83
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c29c9197953840c40800000000000000
+      internalID: 5477647467096426796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezgif-45d8d6c6e5a579-Photoroom_18
+      rect:
+        serializedVersion: 2
+        x: 1117
+        y: 218
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fd8c18d65463e0c0800000000000000
+      internalID: -4547680874558353932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezgif-45d8d6c6e5a579-Photoroom_19
+      rect:
+        serializedVersion: 2
+        x: 834
+        y: 154
+        width: 11
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9773bb35182463640800000000000000
+      internalID: 5059304354620323705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezgif-45d8d6c6e5a579-Photoroom_20
+      rect:
+        serializedVersion: 2
+        x: 844
+        y: 164
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cff2b598dcbc368a0800000000000000
+      internalID: -6312978169010114564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezgif-45d8d6c6e5a579-Photoroom_21
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 169
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b25e65600c3bc2d10800000000000000
+      internalID: 2102252763396629803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezgif-45d8d6c6e5a579-Photoroom_22
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 167
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 821250cbc08acd290800000000000000
+      internalID: -7864226076648201944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezgif-45d8d6c6e5a579-Photoroom_23
+      rect:
+        serializedVersion: 2
+        x: 1089
+        y: 170
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6989ef341d9a02a0800000000000000
+      internalID: -6770426379500942994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezgif-45d8d6c6e5a579-Photoroom_24
+      rect:
+        serializedVersion: 2
+        x: 1099
+        y: 170
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97b8b7187c92d6ff0800000000000000
+      internalID: -41330884728878215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezgif-45d8d6c6e5a579-Photoroom_25
+      rect:
+        serializedVersion: 2
+        x: 1107
+        y: 174
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9906cc9387aa5260800000000000000
+      internalID: 7087161147333675419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezgif-45d8d6c6e5a579-Photoroom_26
+      rect:
+        serializedVersion: 2
+        x: 1197
+        y: 166
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b20cfff6393533e0800000000000000
+      internalID: -2074689144948522312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezgif-45d8d6c6e5a579-Photoroom_27
+      rect:
+        serializedVersion: 2
+        x: 1212
+        y: 166
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 042851415de08cce0800000000000000
+      internalID: -1384840577088650688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezgif-45d8d6c6e5a579-Photoroom_28
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 153
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f60cd997e69449f0800000000000000
+      internalID: -485096938386225417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezgif-45d8d6c6e5a579-Photoroom_29
+      rect:
+        serializedVersion: 2
+        x: 931
+        y: 156
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6423d9864e3b59b0800000000000000
+      internalID: -5090406481131264913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezgif-45d8d6c6e5a579-Photoroom_30
+      rect:
+        serializedVersion: 2
+        x: 942
+        y: 162
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c6734a4ad544c8e0800000000000000
+      internalID: -1674136357623859512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezgif-45d8d6c6e5a579-Photoroom_31
+      rect:
+        serializedVersion: 2
+        x: 953
+        y: 164
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05aba750cce95afc0800000000000000
+      internalID: -3484204137598764464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezgif-45d8d6c6e5a579-Photoroom_32
+      rect:
+        serializedVersion: 2
+        x: 966
+        y: 157
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41046bcfdf0228b30800000000000000
+      internalID: 4288026070448750612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezgif-45d8d6c6e5a579-Photoroom_33
+      rect:
+        serializedVersion: 2
+        x: 1075
+        y: 159
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf7ea269554115640800000000000000
+      internalID: 5066853413592688636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezgif-45d8d6c6e5a579-Photoroom_34
+      rect:
+        serializedVersion: 2
+        x: 1090
+        y: 160
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e17f7f54d5f5964d0800000000000000
+      internalID: -3140874410903734498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezgif-45d8d6c6e5a579-Photoroom_35
+      rect:
+        serializedVersion: 2
+        x: 1191
+        y: 160
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4df2f1cabff9571c0800000000000000
+      internalID: -4506519948840980524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezgif-45d8d6c6e5a579-Photoroom_36
+      rect:
+        serializedVersion: 2
+        x: 1212
+        y: 157
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 963005ba49a7d3780800000000000000
+      internalID: -8701664126062034071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezgif-45d8d6c6e5a579-Photoroom_37
+      rect:
+        serializedVersion: 2
+        x: 1226
+        y: 159
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4935f3b602c5dd7c0800000000000000
+      internalID: -4044975596000816236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezgif-45d8d6c6e5a579-Photoroom_38
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 147
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1473daf73e7415150800000000000000
+      internalID: 5859543632610932545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezgif-45d8d6c6e5a579-Photoroom_39
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 154
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf6338b104e6646a0800000000000000
+      internalID: -6465358993425221892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezgif-45d8d6c6e5a579-Photoroom_40
+      rect:
+        serializedVersion: 2
+        x: 965
+        y: 149
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25db8f579cab59050800000000000000
+      internalID: 5806752668994551122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezgif-45d8d6c6e5a579-Photoroom_41
+      rect:
+        serializedVersion: 2
+        x: 973
+        y: 148
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77575f8ffa8aea7b0800000000000000
+      internalID: -5211042245071506057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezgif-45d8d6c6e5a579-Photoroom_42
+      rect:
+        serializedVersion: 2
+        x: 1070
+        y: 148
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63ee5c6fba3a843f0800000000000000
+      internalID: -916302565194994122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezgif-45d8d6c6e5a579-Photoroom_43
+      rect:
+        serializedVersion: 2
+        x: 1083
+        y: 145
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72139ffe727d2ba30800000000000000
+      internalID: 4229679566584099111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezgif-45d8d6c6e5a579-Photoroom_44
+      rect:
+        serializedVersion: 2
+        x: 1224
+        y: 152
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbfaae9f476a7af10800000000000000
+      internalID: 2280974757625769916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezgif-45d8d6c6e5a579-Photoroom_45
+      rect:
+        serializedVersion: 2
+        x: 1233
+        y: 148
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 583811dc0312b6c50800000000000000
+      internalID: 6659452967480034181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezgif-45d8d6c6e5a579-Photoroom_46
+      rect:
+        serializedVersion: 2
+        x: 807
+        y: 140
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c82122518423fed0800000000000000
+      internalID: -2381519640101574459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezgif-45d8d6c6e5a579-Photoroom_47
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 143
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0025b3da6f6a78360800000000000000
+      internalID: 7171884510009315840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezgif-45d8d6c6e5a579-Photoroom_48
+      rect:
+        serializedVersion: 2
+        x: 972
+        y: 141
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fb48c00d52c1b4a0800000000000000
+      internalID: -6579263875910710287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezgif-45d8d6c6e5a579-Photoroom_49
+      rect:
+        serializedVersion: 2
+        x: 1062
+        y: 143
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c5a5722c9c6851f0800000000000000
+      internalID: -1055974694769547838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezgif-45d8d6c6e5a579-Photoroom_50
+      rect:
+        serializedVersion: 2
+        x: 1235
+        y: 141
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db98fc1248f986ed0800000000000000
+      internalID: -2420509409859892803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezgif-45d8d6c6e5a579-Photoroom_51
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 0
+        width: 77
+        height: 81
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77fc09376138495f0800000000000000
+      internalID: -750831105412640905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezgif-45d8d6c6e5a579-Photoroom_52
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 76
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cb189f2a79dbf840800000000000000
+      internalID: 5259036108692921281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezgif-45d8d6c6e5a579-Photoroom_53
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 0
+        width: 83
+        height: 84
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a51abf16981a4f70800000000000000
+      internalID: 9172170624149886372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezgif-45d8d6c6e5a579-Photoroom_54
+      rect:
+        serializedVersion: 2
+        x: 604
+        y: 0
+        width: 77
+        height: 92
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 983bd8fb6cb02c2c0800000000000000
+      internalID: -4412951736624499831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezgif-45d8d6c6e5a579-Photoroom_55
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 30
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eeb36e2177bfcbea0800000000000000
+      internalID: -5855528926651728914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezgif-45d8d6c6e5a579-Photoroom_56
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 30
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df77111082c8ca7d0800000000000000
+      internalID: -2905793556116310019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezgif-45d8d6c6e5a579-Photoroom_57
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 34
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5abf0ade43f336a80800000000000000
+      internalID: -8474860577223541851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezgif-45d8d6c6e5a579-Photoroom_58
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 24
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12b348353e404dd40800000000000000
+      internalID: 5608112810388372257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezgif-45d8d6c6e5a579-Photoroom_59
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 30
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e22d7b1cff2c8b00800000000000000
+      internalID: 832092790996148962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezgif-45d8d6c6e5a579-Photoroom_60
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 30
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51b363f31fc29d190800000000000000
+      internalID: -7937263453604529387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezgif-45d8d6c6e5a579-Photoroom_61
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 32
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5733a22e3cf006fa0800000000000000
+      internalID: -5809626185320483979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezgif-45d8d6c6e5a579-Photoroom_62
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 20
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa4efec67de6fa3f0800000000000000
+      internalID: -887368730044013393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezgif-45d8d6c6e5a579-Photoroom_63
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 24
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71b6270c3f86eb4d0800000000000000
+      internalID: -3116938495978738921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezgif-45d8d6c6e5a579-Photoroom_64
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 20
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d44fddc327b0c7e60800000000000000
+      internalID: 7961250826559550541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezgif-45d8d6c6e5a579-Photoroom_65
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 20
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8110767e7e8d0c800800000000000000
+      internalID: 630742438363201816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezgif-45d8d6c6e5a579-Photoroom_66
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 27
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e969301c7669cd90800000000000000
+      internalID: -7077012656401847837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezgif-45d8d6c6e5a579-Photoroom_67
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 18
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 958afb5ec7d867c80800000000000000
+      internalID: -8325311293577779111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezgif-45d8d6c6e5a579-Photoroom_68
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 20
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65ef0dcd785f49720800000000000000
+      internalID: 2852174427906440790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezgif-45d8d6c6e5a579-Photoroom_69
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 20
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a83319aa8bc60e8a0800000000000000
+      internalID: -6277898340163046518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezgif-45d8d6c6e5a579-Photoroom_70
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 20
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2197a73a57229320800000000000000
+      internalID: 2563154406361501996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezgif-45d8d6c6e5a579-Photoroom_71
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 18
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fd06dea9252d4710800000000000000
+      internalID: 1679039097036213746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezgif-45d8d6c6e5a579-Photoroom_72
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 18
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf897766b1a9d2e40800000000000000
+      internalID: 5633328151384267004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezgif-45d8d6c6e5a579-Photoroom_73
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 9
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72f75d320daa1c5d0800000000000000
+      internalID: -3043964062194630873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezgif-45d8d6c6e5a579-Photoroom_74
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 7
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df8325af66bcd0590800000000000000
+      internalID: -7706279744214255363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezgif-45d8d6c6e5a579-Photoroom_75
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 11
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6ed12fd280dc6e40800000000000000
+      internalID: 5651120892950994543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezgif-45d8d6c6e5a579-Photoroom_76
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 7
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c9bfe37303b14c10800000000000000
+      internalID: 2036105333959539141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezgif-45d8d6c6e5a579-Photoroom_77
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 5
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ea694b6ef66bf940800000000000000
+      internalID: 5330967826830813928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezgif-45d8d6c6e5a579-Photoroom_78
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 11
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b46647ed3307cce0800000000000000
+      internalID: -1385134795985099593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezgif-45d8d6c6e5a579-Photoroom_79
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 7
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a197b0dea4b39050800000000000000
+      internalID: 5806183007529701798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezgif-45d8d6c6e5a579-Photoroom_80
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 12
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6cec5c858e2c4fc0800000000000000
+      internalID: -3509378858508030867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezgif-45d8d6c6e5a579-Photoroom_81
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 0
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2796fd63b0609ed00800000000000000
+      internalID: 1002339037301664114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezgif-45d8d6c6e5a579-Photoroom_82
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 3
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdcc8ecd919abc600800000000000000
+      internalID: 489670913045351643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ezgif-45d8d6c6e5a579-Photoroom_83
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 0
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19b35d89b26381060800000000000000
+      internalID: 6924343987957742481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: a12d678346dda4c40988d228524e41e7
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ezgif-45d8d6c6e5a579-Photoroom_0: -240035880151429609
+      ezgif-45d8d6c6e5a579-Photoroom_1: -5897949713501388113
+      ezgif-45d8d6c6e5a579-Photoroom_10: -7534617157694704978
+      ezgif-45d8d6c6e5a579-Photoroom_11: -4655111916822902036
+      ezgif-45d8d6c6e5a579-Photoroom_12: 3006484441014241151
+      ezgif-45d8d6c6e5a579-Photoroom_13: 3490127736270825640
+      ezgif-45d8d6c6e5a579-Photoroom_14: -2472226262982870526
+      ezgif-45d8d6c6e5a579-Photoroom_15: -1780799019672272208
+      ezgif-45d8d6c6e5a579-Photoroom_16: 263871450854420658
+      ezgif-45d8d6c6e5a579-Photoroom_17: 5477647467096426796
+      ezgif-45d8d6c6e5a579-Photoroom_18: -4547680874558353932
+      ezgif-45d8d6c6e5a579-Photoroom_19: 5059304354620323705
+      ezgif-45d8d6c6e5a579-Photoroom_2: -435778962528513909
+      ezgif-45d8d6c6e5a579-Photoroom_20: -6312978169010114564
+      ezgif-45d8d6c6e5a579-Photoroom_21: 2102252763396629803
+      ezgif-45d8d6c6e5a579-Photoroom_22: -7864226076648201944
+      ezgif-45d8d6c6e5a579-Photoroom_23: -6770426379500942994
+      ezgif-45d8d6c6e5a579-Photoroom_24: -41330884728878215
+      ezgif-45d8d6c6e5a579-Photoroom_25: 7087161147333675419
+      ezgif-45d8d6c6e5a579-Photoroom_26: -2074689144948522312
+      ezgif-45d8d6c6e5a579-Photoroom_27: -1384840577088650688
+      ezgif-45d8d6c6e5a579-Photoroom_28: -485096938386225417
+      ezgif-45d8d6c6e5a579-Photoroom_29: -5090406481131264913
+      ezgif-45d8d6c6e5a579-Photoroom_3: -4662142531803153086
+      ezgif-45d8d6c6e5a579-Photoroom_30: -1674136357623859512
+      ezgif-45d8d6c6e5a579-Photoroom_31: -3484204137598764464
+      ezgif-45d8d6c6e5a579-Photoroom_32: 4288026070448750612
+      ezgif-45d8d6c6e5a579-Photoroom_33: 5066853413592688636
+      ezgif-45d8d6c6e5a579-Photoroom_34: -3140874410903734498
+      ezgif-45d8d6c6e5a579-Photoroom_35: -4506519948840980524
+      ezgif-45d8d6c6e5a579-Photoroom_36: -8701664126062034071
+      ezgif-45d8d6c6e5a579-Photoroom_37: -4044975596000816236
+      ezgif-45d8d6c6e5a579-Photoroom_38: 5859543632610932545
+      ezgif-45d8d6c6e5a579-Photoroom_39: -6465358993425221892
+      ezgif-45d8d6c6e5a579-Photoroom_4: 3520409448165308232
+      ezgif-45d8d6c6e5a579-Photoroom_40: 5806752668994551122
+      ezgif-45d8d6c6e5a579-Photoroom_41: -5211042245071506057
+      ezgif-45d8d6c6e5a579-Photoroom_42: -916302565194994122
+      ezgif-45d8d6c6e5a579-Photoroom_43: 4229679566584099111
+      ezgif-45d8d6c6e5a579-Photoroom_44: 2280974757625769916
+      ezgif-45d8d6c6e5a579-Photoroom_45: 6659452967480034181
+      ezgif-45d8d6c6e5a579-Photoroom_46: -2381519640101574459
+      ezgif-45d8d6c6e5a579-Photoroom_47: 7171884510009315840
+      ezgif-45d8d6c6e5a579-Photoroom_48: -6579263875910710287
+      ezgif-45d8d6c6e5a579-Photoroom_49: -1055974694769547838
+      ezgif-45d8d6c6e5a579-Photoroom_5: 4020180419253026356
+      ezgif-45d8d6c6e5a579-Photoroom_50: -2420509409859892803
+      ezgif-45d8d6c6e5a579-Photoroom_51: -750831105412640905
+      ezgif-45d8d6c6e5a579-Photoroom_52: 5259036108692921281
+      ezgif-45d8d6c6e5a579-Photoroom_53: 9172170624149886372
+      ezgif-45d8d6c6e5a579-Photoroom_54: -4412951736624499831
+      ezgif-45d8d6c6e5a579-Photoroom_55: -5855528926651728914
+      ezgif-45d8d6c6e5a579-Photoroom_56: -2905793556116310019
+      ezgif-45d8d6c6e5a579-Photoroom_57: -8474860577223541851
+      ezgif-45d8d6c6e5a579-Photoroom_58: 5608112810388372257
+      ezgif-45d8d6c6e5a579-Photoroom_59: 832092790996148962
+      ezgif-45d8d6c6e5a579-Photoroom_6: 7565149659551772468
+      ezgif-45d8d6c6e5a579-Photoroom_60: -7937263453604529387
+      ezgif-45d8d6c6e5a579-Photoroom_61: -5809626185320483979
+      ezgif-45d8d6c6e5a579-Photoroom_62: -887368730044013393
+      ezgif-45d8d6c6e5a579-Photoroom_63: -3116938495978738921
+      ezgif-45d8d6c6e5a579-Photoroom_64: 7961250826559550541
+      ezgif-45d8d6c6e5a579-Photoroom_65: 630742438363201816
+      ezgif-45d8d6c6e5a579-Photoroom_66: -7077012656401847837
+      ezgif-45d8d6c6e5a579-Photoroom_67: -8325311293577779111
+      ezgif-45d8d6c6e5a579-Photoroom_68: 2852174427906440790
+      ezgif-45d8d6c6e5a579-Photoroom_69: -6277898340163046518
+      ezgif-45d8d6c6e5a579-Photoroom_7: -6480096659131303606
+      ezgif-45d8d6c6e5a579-Photoroom_70: 2563154406361501996
+      ezgif-45d8d6c6e5a579-Photoroom_71: 1679039097036213746
+      ezgif-45d8d6c6e5a579-Photoroom_72: 5633328151384267004
+      ezgif-45d8d6c6e5a579-Photoroom_73: -3043964062194630873
+      ezgif-45d8d6c6e5a579-Photoroom_74: -7706279744214255363
+      ezgif-45d8d6c6e5a579-Photoroom_75: 5651120892950994543
+      ezgif-45d8d6c6e5a579-Photoroom_76: 2036105333959539141
+      ezgif-45d8d6c6e5a579-Photoroom_77: 5330967826830813928
+      ezgif-45d8d6c6e5a579-Photoroom_78: -1385134795985099593
+      ezgif-45d8d6c6e5a579-Photoroom_79: 5806183007529701798
+      ezgif-45d8d6c6e5a579-Photoroom_8: 6554154339117988283
+      ezgif-45d8d6c6e5a579-Photoroom_80: -3509378858508030867
+      ezgif-45d8d6c6e5a579-Photoroom_81: 1002339037301664114
+      ezgif-45d8d6c6e5a579-Photoroom_82: 489670913045351643
+      ezgif-45d8d6c6e5a579-Photoroom_83: 6924343987957742481
+      ezgif-45d8d6c6e5a579-Photoroom_9: -7906281857043860751
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

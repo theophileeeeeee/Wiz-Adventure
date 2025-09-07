@@ -1,0 +1,429 @@
+fileFormatVersion: 2
+guid: dcd79824414459d41adbe755b26ad307
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1727105625710321767
+    second: boutons-Photoroom_0
+  - first:
+      213: 8329696534861172200
+    second: boutons-Photoroom_1
+  - first:
+      213: -5546554733407913525
+    second: boutons-Photoroom_2
+  - first:
+      213: 5140341977073169897
+    second: boutons-Photoroom_3
+  - first:
+      213: 397229650777603526
+    second: boutons-Photoroom_4
+  - first:
+      213: -4471157466041188279
+    second: boutons-Photoroom_5
+  - first:
+      213: -8277614898338931261
+    second: boutons-Photoroom_6
+  - first:
+      213: 8679477663659871598
+    second: boutons-Photoroom_7
+  - first:
+      213: -4096081779178325380
+    second: boutons-Photoroom_8
+  - first:
+      213: -2898865488268731377
+    second: boutons-Photoroom_9
+  - first:
+      213: -323306870383520002
+    second: boutons-Photoroom_10
+  - first:
+      213: -5319293336005253087
+    second: boutons-Photoroom_11
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: boutons-Photoroom_0
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 666
+        width: 274
+        height: 293
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 760ea0e7a69e7f710800000000000000
+      internalID: 1727105625710321767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boutons-Photoroom_1
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 666
+        width: 274
+        height: 292
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8edc337add6099370800000000000000
+      internalID: 8329696534861172200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boutons-Photoroom_2
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 666
+        width: 275
+        height: 293
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc9b5fb5bdda603b0800000000000000
+      internalID: -5546554733407913525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boutons-Photoroom_3
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 666
+        width: 275
+        height: 293
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e5b97f1bc9265740800000000000000
+      internalID: 5140341977073169897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boutons-Photoroom_4
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 344
+        width: 274
+        height: 292
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cdf9d4434e338500800000000000000
+      internalID: 397229650777603526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boutons-Photoroom_5
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 344
+        width: 274
+        height: 292
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94087cd49f143f1c0800000000000000
+      internalID: -4471157466041188279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boutons-Photoroom_6
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 344
+        width: 275
+        height: 292
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cdd60d4b11002d80800000000000000
+      internalID: -8277614898338931261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boutons-Photoroom_7
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 343
+        width: 275
+        height: 293
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6d426203f2b37870800000000000000
+      internalID: 8679477663659871598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boutons-Photoroom_8
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 22
+        width: 274
+        height: 292
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7a3025e25bc727c0800000000000000
+      internalID: -4096081779178325380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boutons-Photoroom_9
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 22
+        width: 274
+        height: 292
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0c5a10823925c7d0800000000000000
+      internalID: -2898865488268731377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boutons-Photoroom_10
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 22
+        width: 275
+        height: 292
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef6d8554d12638bf0800000000000000
+      internalID: -323306870383520002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: boutons-Photoroom_11
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 22
+        width: 275
+        height: 292
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 128ed4bc4e21e26b0800000000000000
+      internalID: -5319293336005253087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      boutons-Photoroom_0: 1727105625710321767
+      boutons-Photoroom_1: 8329696534861172200
+      boutons-Photoroom_10: -323306870383520002
+      boutons-Photoroom_11: -5319293336005253087
+      boutons-Photoroom_2: -5546554733407913525
+      boutons-Photoroom_3: 5140341977073169897
+      boutons-Photoroom_4: 397229650777603526
+      boutons-Photoroom_5: -4471157466041188279
+      boutons-Photoroom_6: -8277614898338931261
+      boutons-Photoroom_7: 8679477663659871598
+      boutons-Photoroom_8: -4096081779178325380
+      boutons-Photoroom_9: -2898865488268731377
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
